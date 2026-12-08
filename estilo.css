@@ -1,0 +1,174 @@
+/* 1. Tipografia e Fundo */
+body {
+  background-color: #FAF7F2;
+  color: #1F3A32;
+  font-family: Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 20px;
+}
+
+h1, h2 {
+  font-family: Georgia, serif;
+  color: #1F3A32;
+}
+
+/* 2. Cabeçalho e Menu */
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0 0 0;
+}
+
+nav li {
+  display: inline-block;
+  margin: 0 12px;
+}
+
+nav a {
+  color: #1F3A32;
+  font-weight: bold;
+  text-decoration: none;
+  border-bottom: 2px solid #9C7A3C;
+  padding-bottom: 4px;
+}
+
+nav a:hover {
+  color: #9C7A3C;
+}
+
+/* Linha divisória discreta */
+hr {
+  border: 0;
+  border-top: 1px solid #9C7A3C;
+  max-width: 720px;
+  margin: 25px auto;
+  opacity: 0.5;
+}
+
+/* 3. Cartões Centralizados */
+.cartao {
+  background-color: #FFFFFF;
+  border: 2px solid #9C7A3C;
+  border-radius: 12px;
+  padding: 30px;
+  max-width: 720px;
+  margin: 0 auto 25px auto;
+}
+
+.cartao h2 {
+  margin-top: 0;
+  border-bottom: 1px solid #9C7A3C;
+  padding-bottom: 8px;
+}
+
+/* 4. Imagens */
+.foto-capa,
+.foto-local {
+  width: 100%;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #9C7A3C;
+  margin-bottom: 16px;
+}
+
+/* 5. Formulário */
+.campo-grupo {
+  margin-bottom: 18px;
+}
+
+.acomp-extra {
+  margin-top: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+}
+
+.opcao-item {
+  margin-bottom: 10px;
+}
+
+.opcao-item input[type="radio"],
+.opcao-item input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.2);
+}
+
+.opcao-item label {
+  display: inline;
+  cursor: pointer;
+}
+
+fieldset {
+  border: 2px solid #9C7A3C;
+  border-radius: 8px;
+  padding: 18px;
+  margin-bottom: 20px;
+}
+
+legend {
+  font-weight: bold;
+  color: #1F3A32;
+  padding: 0 6px;
+}
+
+input[type="text"],
+input[type="tel"],
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  color: #1F3A32;
+  background-color: #FFFFFF;
+  border: 2px solid #1F3A32;
+  border-radius: 6px;
+}
+
+/* 6. Botões e Links-Botão */
+button,
+.botao {
+  background-color: #1F3A32;
+  color: #FFFFFF;
+  font-weight: bold;
+  font-size: 18px;
+  font-family: Arial, sans-serif;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 8px;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+}
+
+button:hover,
+.botao:hover {
+  background-color: #9C7A3C;
+}
+
+/* 7. Regra Obrigatória de Foco */
+a:focus,
+input:focus,
+textarea:focus,
+button:focus {
+  outline: 4px solid #005FCC;
+  outline-offset: 3px;
+}
+
+/* Rodapé */
+footer {
+  text-align: center;
+  max-width: 720px;
+  margin: 20px auto 0 auto;
+  font-size: 16px;
+}

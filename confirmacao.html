@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confirmar Presença — Clara &amp; Roberta</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Clara &amp; Roberta — 15 de Maio de 2027</h1>
+    <nav aria-label="Menu principal">
+      <ul>
+        <li><a href="index.html">O Convite</a></li>
+        <li><a href="confirmacao.html">Confirmar Presença</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="cartao">
+      <h2>Confirmação de Presença</h2>
+      <p>
+        Por favor, preencha o formulário abaixo e envie sua resposta até o dia <strong>20 de Abril</strong> para nos ajudar com a organização da cerimônia e da recepção.
+      </p>
+
+      <form action="#" method="post">
+        <div class="campo-grupo">
+          <label for="nome-completo">Nome Completo</label>
+          <input
+            type="text"
+            id="nome-completo"
+            name="nome-completo"
+            required
+            minlength="3"
+          >
+        </div>
+
+        <div class="campo-grupo">
+          <label for="telefone-whatsapp">Telefone / WhatsApp</label>
+          <input
+            type="tel"
+            id="telefone-whatsapp"
+            name="telefone-whatsapp"
+            required
+          >
+        </div>
+
+        <fieldset>
+          <legend>Você poderá comparecer ao casamento?</legend>
+          <div class="opcao-item">
+            <input type="radio" id="presenca-sim" name="presenca" value="sim">
+            <label for="presenca-sim">Sim, confirmo minha presença com alegria</label>
+          </div>
+          <div class="opcao-item">
+            <input type="radio" id="presenca-nao" name="presenca" value="nao">
+            <label for="presenca-nao">Infelizmente não poderei comparecer</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Você levará acompanhante?</legend>
+          <div class="opcao-item">
+            <input type="radio" id="acompanhante-nenhum" name="acompanhante" value="nenhum">
+            <label for="acompanhante-nenhum">Não, irei sozinho(a)</label>
+          </div>
+          <div class="opcao-item">
+            <input type="radio" id="acompanhante-um" name="acompanhante" value="um">
+            <label for="acompanhante-um">Sim, levarei 1 acompanhante</label>
+          </div>
+          <div class="campo-grupo acomp-extra">
+            <label for="nome-acompanhante">Nome completo do acompanhante (se houver)</label>
+            <input
+              type="text"
+              id="nome-acompanhante"
+              name="nome-acompanhante"
+            >
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Possui alguma restrição alimentar ou alergia? (Marque todas que se aplicam)</legend>
+          <div class="opcao-item">
+            <input type="checkbox" id="restricao-celiaco" name="restricoes" value="celiaco">
+            <label for="restricao-celiaco">Doença Celíaca / Intolerância a Glúten</label>
+          </div>
+          <div class="opcao-item">
+            <input type="checkbox" id="restricao-lactose" name="restricoes" value="lactose">
+            <label for="restricao-lactose">Intolerância à Lactose</label>
+          </div>
+          <div class="opcao-item">
+            <input type="checkbox" id="restricao-alergia" name="restricoes" value="alergia">
+            <label for="restricao-alergia">Alergia a Frutos do Mar ou Oleaginosas (castanhas/amendoim)</label>
+          </div>
+          <div class="opcao-item">
+            <input type="checkbox" id="restricao-vegano" name="restricoes" value="vegano">
+            <label for="restricao-vegano">Vegetariano(a) ou Vegano(a)</label>
+          </div>
+        </fieldset>
+
+        <div class="campo-grupo">
+          <label for="observacoes">Outras alergias específicas ou recado para as noivas</label>
+          <textarea id="observacoes" name="observacoes" rows="4"></textarea>
+        </div>
+
+        <button type="submit">Enviar Confirmação</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>casamento dos sonhos</p>
+  </footer>
+</body>
+</html>
